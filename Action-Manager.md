@@ -1,3 +1,4 @@
+Manages actions (move, rest, ability) for characters
 ```c# 
 public static void DealDamage(int sourceCharacterId, int targetCharacterId)
 ```
