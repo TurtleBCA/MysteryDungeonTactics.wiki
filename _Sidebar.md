@@ -1,0 +1,11 @@
+API documentation
+* [AbilityManager.cs](https://github.com/TurtleBCA/MysteryDungeonTactics/wiki/AbilityManager.cs)
+* [ActionManager.cs](https://github.com/TurtleBCA/MysteryDungeonTactics/wiki/ActionManager.cs)
+* [AiManager.cs](https://github.com/TurtleBCA/MysteryDungeonTactics/wiki/AIManager.cs)
+* [CameraManager.cs](https://github.com/TurtleBCA/MysteryDungeonTactics/wiki/CameraManager.cs)
+* [CharacterManager.cs](https://github.com/TurtleBCA/MysteryDungeonTactics/wiki/CharacterManager.cs)
+* [InputManager.cs](https://github.com/TurtleBCA/MysteryDungeonTactics/wiki/InputManager.cs)
+* [ManagerManager.cs](https://github.com/TurtleBCA/MysteryDungeonTactics/wiki/ManagerManager.cs)
+* [RawMapManager.cs](https://github.com/TurtleBCA/MysteryDungeonTactics/wiki/RawMapManager.cs)
+* [TurnManager.cs](https://github.com/TurtleBCA/MysteryDungeonTactics/wiki/TurnManager.cs)
+* [UiManager.cs](https://github.com/TurtleBCA/MysteryDungeonTactics/wiki/UiManager.cs)
